@@ -7,6 +7,17 @@
 #   link:      optional URL; link_label picks the button text (paper | thesis | more)
 #   text:      Markdown allowed
 
+- date: 2026-11-16
+  category: event
+  image: /assets/img/news/spsas-nqp-2026.jpg
+  title:
+    en: Vinicius Bastos Marcos at SPSAS-NQP 2026
+    pt: Vinicius Bastos Marcos na SPSAS-NQP 2026
+  text:
+    en: From November 16 to 27, PhD student Vinicius Bastos Marcos took part in the FAPESP São Paulo School of Advanced Science on Nonlinear and Quantum Photonics (SPSAS-NQP 2026) at Unicamp, in Campinas. He met researchers and students from many countries, joined the theoretical lab on quantum states of light, presented the poster *Deep Learning-Based Inverse Design of Plasmonic Resonators for Enhanced Quantum Emitter Coupling* and visited CNPEM, including LNNano and the Sirius synchrotron light source.
+    pt: De 16 a 27 de novembro, o doutorando Vinicius Bastos Marcos participou da Escola São Paulo de Ciência Avançada da FAPESP em Fotônica Não Linear e Quântica (SPSAS-NQP 2026), na Unicamp, em Campinas. Ele conheceu pesquisadores e estudantes de diversos países, participou do laboratório teórico de estados quânticos da luz, apresentou o pôster *Deep Learning-Based Inverse Design of Plasmonic Resonators for Enhanced Quantum Emitter Coupling* e visitou o CNPEM, incluindo o LNNano e a fonte de luz síncrotron Sirius.
+  link: https://www.linkedin.com/posts/nanoplasmonics-ifsc-usp_nas-%C3%BAltimas-duas-semanas-nosso-doutorando-activity-7533200611043909633-ha8p
+
 - date: 2026-10-20
   category: group
   image: /assets/img/group.jpg
