@@ -74,6 +74,7 @@ en:
     now: Now
     read_more: Read more
     read_less: Show less
+    close: Close
     supervisor: Supervisor
     supervisor_postdoc: Supervisor
     cosupervisor: Co-supervisor
@@ -233,6 +234,7 @@ pt:
     now: Atualmente
     read_more: Leia mais
     read_less: Mostrar menos
+    close: Fechar
     supervisor: Orientador
     supervisor_postdoc: Supervisor
     cosupervisor: Coorientador

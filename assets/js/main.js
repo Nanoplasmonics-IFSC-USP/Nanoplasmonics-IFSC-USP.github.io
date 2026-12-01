@@ -42,3 +42,17 @@
     });
   });
 })();
+
+// People: profile pop-ups
+(function () {
+  document.querySelectorAll('[data-profile]').forEach(function (button) {
+    var dialog = document.getElementById(button.getAttribute('data-profile'));
+    if (!dialog || typeof dialog.showModal !== 'function') return;
+    button.addEventListener('click', function () {
+      dialog.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
+      dialog.showModal();
+    });
+    dialog.querySelector('.profile-close').addEventListener('click', function () { dialog.close(); });
+    dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+  });
+})();
