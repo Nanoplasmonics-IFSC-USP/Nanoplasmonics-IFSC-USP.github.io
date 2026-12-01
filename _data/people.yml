@@ -366,7 +366,6 @@
 
 - name: Dr. Rafael Humberto Scapin
   category: alumni
-  photo: /assets/img/people/scapin.jpg
   level: phd
   year: 2003
   role:
@@ -489,7 +488,6 @@
   category: alumni
   level: postdoc
   year: 2013
-  photo: /assets/img/people/victor.jpg
   role:
     en: Postdoc (2009–2013), IFSC-USP
     pt: Pós-doutorado (2009–2013), IFSC-USP
@@ -503,7 +501,6 @@
   category: alumni
   level: postdoc
   year: 2025
-  photo: /assets/img/people/jessica.jpg
   role:
     en: Postdoc (2023–2025), IFSC-USP / CEPOF
     pt: Pós-doutorado (2023–2025), IFSC-USP / CEPOF
@@ -523,7 +520,6 @@
 
 - name: Dr. José Luis Clabel Huamán
   category: alumni
-  photo: /assets/img/people/clabel.jpg
   level: postdoc
   year: 2019
   role:

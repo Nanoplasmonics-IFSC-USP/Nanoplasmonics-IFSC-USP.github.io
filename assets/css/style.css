@@ -391,6 +391,16 @@ p { margin: 0 0 1em; }
 .person-note { font-size: 0.86rem; font-weight: 500; color: var(--gold-deep); background: #f4f7e6; border-left: 3px solid var(--gold-deep); padding: 6px 10px; border-radius: 4px; margin-bottom: 8px; }
 .person-bio { color: var(--ink-muted); font-size: 0.93rem; }
 .person-bio p { margin-bottom: 0.6em; }
+.person-more { margin-bottom: 8px; }
+.person-more summary { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; list-style: none; font-size: 0.88rem; font-weight: 600; color: var(--gold-deep); padding: 2px 0; }
+.person-more summary::-webkit-details-marker { display: none; }
+.person-more summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); transition: transform .2s ease; }
+.person-more[open] summary::after { transform: rotate(-135deg) translateY(-2px); }
+.person-more summary:hover { text-decoration: underline; }
+.person-more summary:focus-visible { outline: 2px solid var(--gold-deep); outline-offset: 2px; border-radius: 3px; }
+.person-more .more-close, .person-more[open] .more-open { display: none; }
+.person-more[open] .more-close { display: inline; }
+.person-more .person-bio { margin-top: 6px; }
 .person-links { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 0; }
 
 /* PI: horizontal, larger */
@@ -413,7 +423,6 @@ p { margin: 0 0 1em; }
 .alumni-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px 32px; }
 .alumni-list li { padding: 14px 0; border-bottom: 1px solid var(--line); display: flex; gap: 16px; align-items: flex-start; }
 .alumni-body { display: flex; flex-direction: column; min-width: 0; }
-.alumni-photo { width: 64px; height: 64px; flex: none; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
 .alumni-name { font-weight: 600; }
 .alumni-role, .alumni-now { font-size: 0.92rem; color: var(--ink-muted); }
 .alumni-list .person-links { margin-top: 8px; }

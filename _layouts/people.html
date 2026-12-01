@@ -48,7 +48,6 @@ layout: default
       <ul class="alumni-list">
         {% for a in sorted_people %}
         <li>
-          {% if a.photo and a.photo != "" %}<img class="alumni-photo" src="{{ a.photo | relative_url }}" alt="{{ a.name }}" loading="lazy">{% endif %}
           <div class="alumni-body">
           <span class="alumni-name">{{ a.name }}</span>
           {% if a.role %}<span class="alumni-role">{{ a.role[lang] }}</span>{% endif %}

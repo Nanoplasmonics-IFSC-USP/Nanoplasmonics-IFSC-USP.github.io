@@ -72,6 +72,8 @@ en:
       msc: Master's
       undergrad: Undergraduate research
     now: Now
+    read_more: Read more
+    read_less: Show less
 
   collaborations:
     title: Collaborations
@@ -226,6 +228,8 @@ pt:
       msc: Mestrado
       undergrad: Iniciação Científica
     now: Atualmente
+    read_more: Leia mais
+    read_less: Mostrar menos
 
   collaborations:
     title: Colaborações
