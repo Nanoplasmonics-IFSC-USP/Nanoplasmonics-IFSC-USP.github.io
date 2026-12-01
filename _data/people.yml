@@ -194,6 +194,24 @@
   scholar: https://scholar.google.com/citations?user=jme1Uj0AAAAJ
   linkedin: https://www.linkedin.com/in/jyacr/
 
+- name: Marciano de Lima Medeiros
+  category: phd
+  photo: /assets/img/people/marciano.jpg
+  role:
+    en: PhD student · UNIFEI (Itajubá)
+    pt: Doutorando · UNIFEI (Itajubá)
+  note:
+    en: >-
+      Exchange PhD student from UNIFEI (Itajubá), supervised by Prof. Danilo Henrique Spadoti, working with the group at IFSC-USP.
+    pt: >-
+      Doutorando em intercâmbio da UNIFEI (Itajubá), sob orientação do Prof. Danilo Henrique Spadoti, atuando junto ao grupo no IFSC-USP.
+  bio:
+    en: >-
+      PhD student in Electrical Engineering at UNIFEI, where he also obtained his MSc; BSc in Physics from the Regional University of Cariri (URCA). Works on silicon nanophotonics: rare-earth-doped tellurite glasses and the modeling of on-chip optical amplifiers based on Er³⁺/Yb³⁺/Tm³⁺-doped nanowaveguides, Bragg couplers and SOI waveguides.
+    pt: >-
+      Doutorando em Engenharia Elétrica na UNIFEI, onde também concluiu o mestrado; graduado em Física pela Universidade Regional do Cariri (URCA). Atua em nanofotônica em silício: vidros teluritos dopados com terras-raras e modelagem de amplificadores ópticos on-chip baseados em nanoguias tridopados (Er³⁺/Yb³⁺/Tm³⁺), nanoacopladores de Bragg e nanoguias em SOI.
+  lattes: http://lattes.cnpq.br/2628692420856172
+
 # ---------------- MSc students ----------------
 
 - name: Jyan Carlos Quispe Aquice
@@ -238,19 +256,6 @@
       Graduando em Física Computacional no IFSC-USP. Atua nas simulações e em aprendizado de máquina no grupo.
 
 # ---------------- Exchange students ----------------
-
-- name: Marciano de Lima Medeiros
-  category: exchange
-  photo: /assets/img/people/marciano.jpg
-  role:
-    en: PhD student · UNIFEI (Itajubá)
-    pt: Doutorando · UNIFEI (Itajubá)
-  bio:
-    en: >-
-      PhD student in Electrical Engineering at UNIFEI, where he also obtained his MSc; BSc in Physics from the Regional University of Cariri (URCA). Works on silicon nanophotonics: rare-earth-doped tellurite glasses and the modeling of on-chip optical amplifiers based on Er³⁺/Yb³⁺/Tm³⁺-doped nanowaveguides, Bragg couplers and SOI waveguides.
-    pt: >-
-      Doutorando em Engenharia Elétrica na UNIFEI, onde também concluiu o mestrado; graduado em Física pela Universidade Regional do Cariri (URCA). Atua em nanofotônica em silício: vidros teluritos dopados com terras-raras e modelagem de amplificadores ópticos on-chip baseados em nanoguias tridopados (Er³⁺/Yb³⁺/Tm³⁺), nanoacopladores de Bragg e nanoguias em SOI.
-  lattes: http://lattes.cnpq.br/2628692420856172
 
 # ---------------- Technical staff ----------------
 
@@ -342,6 +347,9 @@
   role:
     en: MSc (2015) in Physics, IFSC-USP
     pt: Mestrado (2015) em Física, IFSC-USP
+  now:
+    en: Faculty member at UNOESTE (Presidente Prudente), after a PhD at EESC-USP
+    pt: Docente na UNOESTE (Presidente Prudente), após doutorado na EESC-USP
   thesis: https://www.teses.usp.br/teses/disponiveis/76/76132/tde-11092015-103111/
 
 - name: Rodrigo Marques de Oliveira
@@ -351,6 +359,9 @@
   role:
     en: MSc (2003) in Physics, IFSC-USP
     pt: Mestrado (2003) em Física, IFSC-USP
+  now:
+    en: Professor at IFMG, Ouro Branco campus
+    pt: Professor do IFMG, campus Ouro Branco
   thesis: https://www.teses.usp.br/teses/disponiveis/76/76132/tde-12032004-144417/
 
 - name: Dr. Rafael Humberto Scapin
@@ -360,6 +371,9 @@
   role:
     en: PhD (2003) in Physics, IFSC-USP
     pt: Doutorado (2003) em Física, IFSC-USP
+  now:
+    en: Educational technology at Dawson College (Montreal, Canada)
+    pt: Tecnologia educacional no Dawson College (Montreal, Canadá)
   thesis: https://www.teses.usp.br/teses/disponiveis/76/76132/tde-06062007-183824/
 
 - name: Marcos José Semenzato
@@ -470,6 +484,34 @@
 
 # ---- Former postdocs ----
 
+- name: Prof. Dr. Victor Anthony Garcia Rivera
+  category: alumni
+  level: postdoc
+  year: 2013
+  photo: /assets/img/people/victor.jpg
+  role:
+    en: Postdoc (2009–2013), IFSC-USP
+    pt: Pós-doutorado (2009–2013), IFSC-USP
+  now:
+    en: Professor at the Department of Physics, IGCE-UNESP (Rio Claro)
+    pt: Professor do Departamento de Física do IGCE-UNESP (Rio Claro)
+  lattes: http://lattes.cnpq.br/4335695906660499
+  orcid: https://orcid.org/0000-0002-2312-970X
+
+- name: Profa. Dra. Jéssica Fabiana Mariano dos Santos
+  category: alumni
+  level: postdoc
+  year: 2025
+  photo: /assets/img/people/jessica.jpg
+  role:
+    en: Postdoc (2023–2025), IFSC-USP / CEPOF
+    pt: Pós-doutorado (2023–2025), IFSC-USP / CEPOF
+  now:
+    en: Assistant Professor at UNESP Ilha Solteira
+    pt: Professora Assistente na UNESP Ilha Solteira
+  lattes: http://lattes.cnpq.br/4433990310749305
+  orcid: https://orcid.org/0000-0002-7225-2667
+
 - name: Dra. Iram Taj Awan
   category: alumni
   level: postdoc
@@ -485,6 +527,9 @@
   role:
     en: Postdoc (2017–2019), IFSC-USP
     pt: Pós-doutorado (2017–2019), IFSC-USP
+  now:
+    en: Researcher at the Photonics Group, IFSC-USP
+    pt: Pesquisador no Grupo de Fotônica do IFSC-USP
 
 - name: Dr. Fábio Aparecido Ferri
   category: alumni
@@ -493,6 +538,9 @@
   role:
     en: Postdoc (2015), IFSC-USP
     pt: Pós-doutorado (2015), IFSC-USP
+  now:
+    en: Professor at the Department of Physics, UFSCar
+    pt: Professor do Departamento de Física da UFSCar
 
 - name: Dr. Sérgio Paulo Amaral Osório
   category: alumni
@@ -509,6 +557,9 @@
   role:
     en: Research fellow (2000), FAPESP · IFSC-USP
     pt: Bolsista de pesquisa (2000), FAPESP · IFSC-USP
+  now:
+    en: Professor at the Department of Physics, UNICENTRO (Paraná)
+    pt: Professor do Departamento de Física da UNICENTRO (Paraná)
 
 # ---- Former undergraduate researchers (Iniciação Científica) ----
 
