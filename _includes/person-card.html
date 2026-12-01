@@ -8,6 +8,7 @@
   {% if p.linkedin and p.linkedin != "" %}<a class="chip" href="{{ p.linkedin }}">LinkedIn</a>{% endif %}
   {% if p.website and p.website != "" %}<a class="chip" href="{{ p.website }}">Website</a>{% endif %}
 </p>{% endcapture %}
+{% capture lattes_html %}<p class="person-links">{% if p.lattes and p.lattes != "" %}<a class="chip" href="{{ p.lattes }}">Lattes</a>{% endif %}</p>{% endcapture %}
 {% if p.category == "pi" %}
 <article class="person person-pi" data-category="pi">
   <div class="person-side">
@@ -40,7 +41,7 @@
     {% if include.label %}<p class="person-tag">{{ include.label }}</p>{% endif %}
     <h3 class="person-name">{{ p.name }}</h3>
     {% if p.role %}<p class="person-role">{{ p.role[lang] | default: p.role.en }}</p>{% endif %}
-    {{ links_html }}
+    {{ lattes_html }}
     {% if p.note or p.bio or p.supervisor %}
     {% assign tp = site.data.i18n[lang].people %}
     {% assign pid = p.name | slugify | prepend: "profile-" %}
