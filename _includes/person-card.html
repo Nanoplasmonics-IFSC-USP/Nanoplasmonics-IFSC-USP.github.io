@@ -8,6 +8,26 @@
   {% if p.linkedin and p.linkedin != "" %}<a class="chip" href="{{ p.linkedin }}">LinkedIn</a>{% endif %}
   {% if p.website and p.website != "" %}<a class="chip" href="{{ p.website }}">Website</a>{% endif %}
 </p>{% endcapture %}
+{% if p.category == "pi" %}
+<article class="person person-pi" data-category="pi">
+  <div class="person-side">
+    <div class="person-photo">
+      {% if p.photo and p.photo != "" %}
+        <img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">
+      {% else %}
+        <img class="person-placeholder" src="{{ '/assets/img/logo.png' | relative_url }}" alt="" loading="lazy">
+      {% endif %}
+    </div>
+    <h3 class="person-name">{{ p.name }}</h3>
+    {% if p.role %}<p class="person-role">{{ p.role[lang] | default: p.role.en }}</p>{% endif %}
+    {{ links_html }}
+  </div>
+  <div class="person-body">
+    {% if p.note %}<p class="person-note">{{ p.note[lang] | default: p.note.en }}</p>{% endif %}
+    {% if p.bio %}<div class="person-bio">{{ p.bio[lang] | default: p.bio.en | markdownify }}</div>{% endif %}
+  </div>
+</article>
+{% else %}
 <article class="person" data-category="{{ p.category }}">
   <div class="person-photo">
     {% if p.photo and p.photo != "" %}
@@ -20,20 +40,15 @@
     {% if include.label %}<p class="person-tag">{{ include.label }}</p>{% endif %}
     <h3 class="person-name">{{ p.name }}</h3>
     {% if p.role %}<p class="person-role">{{ p.role[lang] | default: p.role.en }}</p>{% endif %}
-    {% if p.category == "pi" %}
+    {{ links_html }}
+    {% if p.note or p.bio %}
+    {% assign tp = site.data.i18n[lang].people %}
+    <details class="person-more">
+      <summary><span class="more-open">{{ tp.read_more }}</span><span class="more-close">{{ tp.read_less }}</span></summary>
       {% if p.note %}<p class="person-note">{{ p.note[lang] | default: p.note.en }}</p>{% endif %}
       {% if p.bio %}<div class="person-bio">{{ p.bio[lang] | default: p.bio.en | markdownify }}</div>{% endif %}
-      {{ links_html }}
-    {% else %}
-      {{ links_html }}
-      {% if p.note or p.bio %}
-      {% assign tp = site.data.i18n[lang].people %}
-      <details class="person-more">
-        <summary><span class="more-open">{{ tp.read_more }}</span><span class="more-close">{{ tp.read_less }}</span></summary>
-        {% if p.note %}<p class="person-note">{{ p.note[lang] | default: p.note.en }}</p>{% endif %}
-        {% if p.bio %}<div class="person-bio">{{ p.bio[lang] | default: p.bio.en | markdownify }}</div>{% endif %}
-      </details>
-      {% endif %}
+    </details>
     {% endif %}
   </div>
 </article>
+{% endif %}

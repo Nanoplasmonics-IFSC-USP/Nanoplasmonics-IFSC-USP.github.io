@@ -417,15 +417,15 @@ p { margin: 0 0 1em; }
 }
 .person-links { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 0; }
 
-/* PI: horizontal, larger */
+/* PI: photo, name and links in a side column; bio fills the rest */
 .people-grid-pi { grid-template-columns: 1fr; }
-.people-grid-pi .person { flex-direction: row; gap: 36px; align-items: flex-start; }
-.people-grid-pi .person-photo { width: 240px; flex: none; margin: 0; }
-.people-grid-pi .person-name { font-size: 1.5rem; }
-.people-grid-pi .person-bio { font-size: 1rem; max-width: 40em; }
-@media (max-width: 640px) {
-  .people-grid-pi .person { flex-direction: column; gap: 16px; }
-  .people-grid-pi .person-photo { width: 100%; max-width: 280px; }
+.person-pi { display: grid; grid-template-columns: 280px 1fr; column-gap: 48px; align-items: start; }
+.person-pi .person-photo { margin-bottom: 18px; }
+.person-pi .person-name { font-size: 1.4rem; }
+.person-pi .person-bio { font-size: 1rem; }
+@media (max-width: 760px) {
+  .person-pi { grid-template-columns: 1fr; row-gap: 12px; }
+  .person-pi .person-side { max-width: 320px; }
 }
 
 .chip {
