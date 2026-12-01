@@ -1,5 +1,13 @@
 {% assign p = include.person %}
 {% assign lang = page.lang %}
+{% capture links_html %}<p class="person-links">
+  {% if p.email and p.email != "" %}<a class="chip" href="mailto:{{ p.email }}">Email</a>{% endif %}
+  {% if p.lattes and p.lattes != "" %}<a class="chip" href="{{ p.lattes }}">Lattes</a>{% endif %}
+  {% if p.orcid and p.orcid != "" %}<a class="chip" href="{{ p.orcid }}">ORCID</a>{% endif %}
+  {% if p.scholar and p.scholar != "" %}<a class="chip" href="{{ p.scholar }}">Scholar</a>{% endif %}
+  {% if p.linkedin and p.linkedin != "" %}<a class="chip" href="{{ p.linkedin }}">LinkedIn</a>{% endif %}
+  {% if p.website and p.website != "" %}<a class="chip" href="{{ p.website }}">Website</a>{% endif %}
+</p>{% endcapture %}
 <article class="person" data-category="{{ p.category }}">
   <div class="person-photo">
     {% if p.photo and p.photo != "" %}
@@ -12,25 +20,20 @@
     {% if include.label %}<p class="person-tag">{{ include.label }}</p>{% endif %}
     <h3 class="person-name">{{ p.name }}</h3>
     {% if p.role %}<p class="person-role">{{ p.role[lang] | default: p.role.en }}</p>{% endif %}
-    {% if p.note %}<p class="person-note">{{ p.note[lang] | default: p.note.en }}</p>{% endif %}
-    {% if p.bio %}
-      {% if p.category == "pi" %}
-      <div class="person-bio">{{ p.bio[lang] | default: p.bio.en | markdownify }}</div>
-      {% else %}
+    {% if p.category == "pi" %}
+      {% if p.note %}<p class="person-note">{{ p.note[lang] | default: p.note.en }}</p>{% endif %}
+      {% if p.bio %}<div class="person-bio">{{ p.bio[lang] | default: p.bio.en | markdownify }}</div>{% endif %}
+      {{ links_html }}
+    {% else %}
+      {{ links_html }}
+      {% if p.note or p.bio %}
       {% assign tp = site.data.i18n[lang].people %}
       <details class="person-more">
         <summary><span class="more-open">{{ tp.read_more }}</span><span class="more-close">{{ tp.read_less }}</span></summary>
-        <div class="person-bio">{{ p.bio[lang] | default: p.bio.en | markdownify }}</div>
+        {% if p.note %}<p class="person-note">{{ p.note[lang] | default: p.note.en }}</p>{% endif %}
+        {% if p.bio %}<div class="person-bio">{{ p.bio[lang] | default: p.bio.en | markdownify }}</div>{% endif %}
       </details>
       {% endif %}
     {% endif %}
-    <p class="person-links">
-      {% if p.email and p.email != "" %}<a class="chip" href="mailto:{{ p.email }}">Email</a>{% endif %}
-      {% if p.lattes and p.lattes != "" %}<a class="chip" href="{{ p.lattes }}">Lattes</a>{% endif %}
-      {% if p.orcid and p.orcid != "" %}<a class="chip" href="{{ p.orcid }}">ORCID</a>{% endif %}
-      {% if p.scholar and p.scholar != "" %}<a class="chip" href="{{ p.scholar }}">Scholar</a>{% endif %}
-      {% if p.linkedin and p.linkedin != "" %}<a class="chip" href="{{ p.linkedin }}">LinkedIn</a>{% endif %}
-      {% if p.website and p.website != "" %}<a class="chip" href="{{ p.website }}">Website</a>{% endif %}
-    </p>
   </div>
 </article>

@@ -401,6 +401,20 @@ p { margin: 0 0 1em; }
 .person-more .more-close, .person-more[open] .more-open { display: none; }
 .person-more[open] .more-close { display: inline; }
 .person-more .person-bio { margin-top: 6px; }
+.person-more .person-note { margin-top: 8px; }
+
+/* Member cards: align photo, tag, name, role, links and "Read more" across each grid row */
+@supports (grid-template-rows: subgrid) {
+  #people-grid .person { display: grid; grid-template-rows: subgrid; grid-row: span 6; row-gap: 0; align-content: start; }
+  #people-grid .person[hidden] { display: none; }
+  #people-grid .person-body { display: contents; }
+  #people-grid .person-photo { grid-row: 1; }
+  #people-grid .person-tag   { grid-row: 2; }
+  #people-grid .person-name  { grid-row: 3; }
+  #people-grid .person-role  { grid-row: 4; }
+  #people-grid .person-links { grid-row: 5; align-self: start; margin: 0 0 8px; }
+  #people-grid .person-more  { grid-row: 6; margin: 0; }
+}
 .person-links { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 0; }
 
 /* PI: horizontal, larger */
