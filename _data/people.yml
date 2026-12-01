@@ -7,6 +7,7 @@
 #   photo:   /assets/img/people/<file>.jpg   (square photos look best; leave "" for a placeholder)
 #   role:    en/pt text under the name
 #   bio:     en/pt short text (Markdown allowed)
+#   supervisor / cosupervisor: names shown under "Read more" (current members)
 #   email, lattes, orcid, scholar, linkedin, website: links (leave "" to hide)
 #   level:   alumni only — postdoc, phd, msc or undergrad (highest level done in the group)
 #   year:    alumni only — year they left the group (used for ordering)
@@ -84,6 +85,7 @@
 
 - name: Dra. Ana Clara Sampaio Pimenta
   category: postdoc
+  supervisor: Prof. Dr. Euclydes Marega Junior
   photo: /assets/img/people/ana-clara.jpg
   role:
     en: Postdoctoral researcher · IFSC-USP
@@ -103,6 +105,7 @@
 
 - name: Vinícius Bastos Marcos
   category: phd
+  supervisor: Prof. Dr. Euclydes Marega Junior
   photo: /assets/img/people/vinicius-bastos-marcos.jpg
   role:
     en: PhD student · IFSC-USP
@@ -121,6 +124,8 @@
 
 - name: Willer Frank de Sousa Oliveira
   category: phd
+  supervisor: Prof. Dr. Euclydes Marega Junior
+  cosupervisor: Dr. Alisson Cadore (CNPEM)
   photo: /assets/img/people/willer.jpg
   role:
     en: PhD student · IFSC-USP
@@ -139,6 +144,7 @@
 
 - name: Matheus Fernandes Sousa Lemes
   category: phd
+  supervisor: Prof. Dr. Euclydes Marega Junior
   photo: /assets/img/people/matheus.jpg
   role:
     en: PhD student · IFSC-USP
@@ -157,15 +163,16 @@
 
 - name: Gabriel Lima Alves
   category: phd
+  supervisor: Prof. Dr. Victor Anthony Garcia Rivera
   photo: /assets/img/people/gabriel.jpg
   role:
     en: PhD student · IFSC-USP
     pt: Doutorando · IFSC-USP
   bio:
     en: >-
-      Direct-doctorate student supervised by Prof. Victor A. G. Rivera; BSc in Computational Physics from IFSC-USP, with a Certificate of Special Studies in Computing from ICMC-USP. Works on near-infrared nanolasers with supercontinuum generation and on the modeling and simulation of plasmonic and integrated photonic systems.
+      Direct-doctorate student; BSc in Computational Physics from IFSC-USP, with a Certificate of Special Studies in Computing from ICMC-USP. Works on near-infrared nanolasers with supercontinuum generation and on the modeling and simulation of plasmonic and integrated photonic systems.
     pt: >-
-      Doutorando direto sob orientação do Prof. Victor A. G. Rivera; bacharel em Física Computacional pelo IFSC-USP, com Certificado de Estudos Especiais em Computação pelo ICMC-USP. Atua em nanolasers no infravermelho próximo com geração de supercontínuo e na modelagem e simulação de sistemas plasmônicos e fotônicos integrados.
+      Doutorando direto; bacharel em Física Computacional pelo IFSC-USP, com Certificado de Estudos Especiais em Computação pelo ICMC-USP. Atua em nanolasers no infravermelho próximo com geração de supercontínuo e na modelagem e simulação de sistemas plasmônicos e fotônicos integrados.
   email: gabriel.limaalvs@usp.br
   lattes: http://lattes.cnpq.br/8811010174446614
   orcid: https://orcid.org/0009-0001-5989-1704
@@ -174,6 +181,7 @@
 
 - name: José Yitzhak Aarón Chacaliaza Ricaldi
   category: phd
+  supervisor: Prof. Dr. Euclydes Marega Junior
   photo: /assets/img/people/jose-ricaldi.jpg
   role:
     en: PhD student · IFSC-USP
@@ -196,15 +204,16 @@
 
 - name: Marciano de Lima Medeiros
   category: phd
+  supervisor: Prof. Dr. Danilo Henrique Spadoti (UNIFEI)
   photo: /assets/img/people/marciano.jpg
   role:
     en: PhD student · UNIFEI (Itajubá)
     pt: Doutorando · UNIFEI (Itajubá)
   note:
     en: >-
-      Exchange PhD student from UNIFEI (Itajubá), supervised by Prof. Danilo Henrique Spadoti, working with the group at IFSC-USP.
+      Exchange PhD student from UNIFEI (Itajubá), working with the group at IFSC-USP.
     pt: >-
-      Doutorando em intercâmbio da UNIFEI (Itajubá), sob orientação do Prof. Danilo Henrique Spadoti, atuando junto ao grupo no IFSC-USP.
+      Doutorando em intercâmbio da UNIFEI (Itajubá), atuando junto ao grupo no IFSC-USP.
   bio:
     en: >-
       PhD student in Electrical Engineering at UNIFEI, where he also obtained his MSc; BSc in Physics from the Regional University of Cariri (URCA). Works on silicon nanophotonics: rare-earth-doped tellurite glasses and the modeling of on-chip optical amplifiers based on Er³⁺/Yb³⁺/Tm³⁺-doped nanowaveguides, Bragg couplers and SOI waveguides.
@@ -216,6 +225,7 @@
 
 - name: Jyan Carlos Quispe Aquice
   category: msc
+  supervisor: Prof. Dr. Victor Anthony Garcia Rivera
   photo: /assets/img/people/jyan-carlos.jpg
   role:
     en: MSc student · IFSC-USP
@@ -233,6 +243,7 @@
 
 - name: Anderson
   category: undergrad
+  supervisor: Prof. Dr. Euclydes Marega Junior
   photo: /assets/img/people/anderson.jpg
   role:
     en: Undergraduate researcher · IFSC-USP
@@ -245,6 +256,7 @@
 
 - name: Alexandre
   category: undergrad
+  supervisor: Prof. Dr. Euclydes Marega Junior
   photo: /assets/img/people/alexandre.jpg
   role:
     en: Undergraduate researcher · IFSC-USP

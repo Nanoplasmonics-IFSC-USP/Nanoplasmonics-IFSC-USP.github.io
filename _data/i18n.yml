@@ -74,6 +74,9 @@ en:
     now: Now
     read_more: Read more
     read_less: Show less
+    supervisor: Supervisor
+    supervisor_postdoc: Supervisor
+    cosupervisor: Co-supervisor
 
   collaborations:
     title: Collaborations
@@ -230,6 +233,9 @@ pt:
     now: Atualmente
     read_more: Leia mais
     read_less: Mostrar menos
+    supervisor: Orientador
+    supervisor_postdoc: Supervisor
+    cosupervisor: Coorientador
 
   collaborations:
     title: Colaborações

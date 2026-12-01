@@ -41,11 +41,13 @@
     <h3 class="person-name">{{ p.name }}</h3>
     {% if p.role %}<p class="person-role">{{ p.role[lang] | default: p.role.en }}</p>{% endif %}
     {{ links_html }}
-    {% if p.note or p.bio %}
+    {% if p.note or p.bio or p.supervisor %}
     {% assign tp = site.data.i18n[lang].people %}
     <details class="person-more">
       <summary><span class="more-open">{{ tp.read_more }}</span><span class="more-close">{{ tp.read_less }}</span></summary>
       {% if p.note %}<p class="person-note">{{ p.note[lang] | default: p.note.en }}</p>{% endif %}
+      {% if p.supervisor %}<p class="person-supervisor"><span>{% if p.category == "postdoc" %}{{ tp.supervisor_postdoc }}{% else %}{{ tp.supervisor }}{% endif %}:</span> {{ p.supervisor }}</p>{% endif %}
+      {% if p.cosupervisor %}<p class="person-supervisor"><span>{{ tp.cosupervisor }}:</span> {{ p.cosupervisor }}</p>{% endif %}
       {% if p.bio %}<div class="person-bio">{{ p.bio[lang] | default: p.bio.en | markdownify }}</div>{% endif %}
     </details>
     {% endif %}
