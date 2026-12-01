@@ -420,8 +420,8 @@ p { margin: 0 0 1em; }
 /* PI: photo, name and links in a side column; bio fills the rest */
 .people-grid-pi { grid-template-columns: 1fr; }
 .person-pi { display: grid; grid-template-columns: 280px 1fr; column-gap: 48px; align-items: start; }
-.person-pi .person-photo { aspect-ratio: 4 / 5; margin-bottom: 18px; }
-.person-pi .person-photo img { object-position: 50% 20%; }
+.person-pi .person-photo { aspect-ratio: 1; margin-bottom: 18px; }
+.person-pi .person-photo img { object-position: 50% 30%; }
 .person-pi .person-name { font-size: 1.4rem; }
 .person-pi .person-bio { font-size: 1rem; }
 @media (max-width: 760px) {
