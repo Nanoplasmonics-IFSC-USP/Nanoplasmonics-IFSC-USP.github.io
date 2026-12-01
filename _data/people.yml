@@ -323,8 +323,8 @@
     pt: Mestrado (2012) e Doutorado (2017) em Física, IFSC-USP
   thesis: https://www.teses.usp.br/teses/disponiveis/76/76131/tde-11102017-153834/
   now:
-    en: Adjunct Professor at the State University of Piauí (UESPI)
-    pt: Professor Adjunto na Universidade Estadual do Piauí (UESPI)
+    en: Adjunct Professor at the State University of Piauí (UESPI), Piripiri campus
+    pt: Professor Adjunto na Universidade Estadual do Piauí (UESPI), campus Piripiri
   orcid: https://orcid.org/0000-0003-1103-679X
 
 - name: Dr. Fernando Wellysson de Alencar Sobreira
@@ -366,14 +366,15 @@
 
 - name: Dr. Rafael Humberto Scapin
   category: alumni
+  photo: /assets/img/people/scapin.jpg
   level: phd
   year: 2003
   role:
     en: PhD (2003) in Physics, IFSC-USP
     pt: Doutorado (2003) em Física, IFSC-USP
   now:
-    en: Educational technology at Dawson College (Montreal, Canada)
-    pt: Tecnologia educacional no Dawson College (Montreal, Canadá)
+    en: Coordinator of Educational Technology at Dawson College (Montreal, Canada)
+    pt: Coordenador de Tecnologia Educacional no Dawson College (Montreal, Canadá)
   thesis: https://www.teses.usp.br/teses/disponiveis/76/76132/tde-06062007-183824/
 
 - name: Marcos José Semenzato
@@ -522,14 +523,15 @@
 
 - name: Dr. José Luis Clabel Huamán
   category: alumni
+  photo: /assets/img/people/clabel.jpg
   level: postdoc
   year: 2019
   role:
     en: Postdoc (2017–2019), IFSC-USP
     pt: Pós-doutorado (2017–2019), IFSC-USP
   now:
-    en: Researcher at the Photonics Group, IFSC-USP
-    pt: Pesquisador no Grupo de Fotônica do IFSC-USP
+    en: Postdoc at the Photonics Group, IFSC-USP (Prof. Cleber R. Mendonça)
+    pt: Pós-doutorando no Grupo de Fotônica do IFSC-USP (Prof. Cleber R. Mendonça)
 
 - name: Dr. Fábio Aparecido Ferri
   category: alumni
