@@ -32,6 +32,14 @@
   featured: true
 
 - year: 2026
+  title: "Emission enhancement of Er<sup>3+</sup>-doped oxide- and oxyfluoro-tellurite glass thin films on silicon for photonic integrated chips: The effect of thermal annealing in oxygen atmosphere"
+  authors: "J. Chacaliaza-Ricaldi, J. Gonzalo, F. Cabello, M. de Oliveira, G. Lozano C., I. Magarotto, D. Manzani, E. Marega Jr., V. Rivera"
+  journal: "Materials Research Bulletin"
+  volume: "205"
+  pages: "114343"
+  doi: "10.1016/j.materresbull.2026.114343"
+
+- year: 2026
   title: "Er<sup>3+</sup>-doped nano-tellurite-glasses embedded in polymeric thin films: An emerging platform for hybrid photonic devices"
   authors: "J. Chacaliaza-Ricaldi, V. Rivera, J. Clabel H., I. Pinto, Y. Messaddeq, E. Marega Jr."
   journal: "Materials Research Bulletin"
@@ -62,6 +70,12 @@
   volume: "1082"
   pages: "191394"
   doi: "10.1016/j.jallcom.2026.191394"
+
+- year: 2026
+  title: "Tailoring the photoluminescence emission of Yb<sup>3+</sup>/Er<sup>3+</sup>/Tm<sup>3+</sup> tri-doped tellurite glasses: A route to solid-state variable-color light-emitting devices"
+  authors: "W. de la Torre, J. Chacaliaza-Ricaldi, J. Quispe-Aquice, G. Lozano C., D. Manzani, E. Marega Jr., J. Ramirez, V. Rivera"
+  journal: "Ceramics International"
+  doi: "10.1016/j.ceramint.2026.11.061"
 
 - year: 2025
   title: "Glass Thin Films: From Deposition to Integrated Photonic Applications"
@@ -96,7 +110,7 @@
 
 - year: 2025
   title: "Polarization-Dependent Plasmon-Induced Doping and Strain Effects in MoS<sub>2</sub> Monolayers on Gold Nanostructures"
-  authors: "M. Lemes, A. Pimenta, G. Lozano Calderón, M. Pereira-da-Silva, A. Ames, M. Teodoro, E. Marega Jr., R. Chiesa, Z. Wang, A. Kis, E. Marega Jr."
+  authors: "M. Lemes, A. Pimenta, G. Lozano Calderón, M. Pereira-da-Silva, A. Ames, M. Teodoro, G. Migliato Marega, R. Chiesa, Z. Wang, A. Kis, E. Marega Jr."
   journal: "ACS Nano"
   volume: "19"
   pages: "2518-2528"
@@ -143,6 +157,14 @@
   volume: "110"
   pages: "035417"
   doi: "10.1103/physrevb.110.035417"
+
+- year: 2024
+  title: "More of almost the same: novel pollen descriptions uncover subtle morphological variation in <i>Mimosa</i> L. (Leguminosae, Mimoseae)"
+  authors: "S. Liau-Kang, R. Barduzzi, G. Lozano Calderón, E. Marega Jr., M. Simon, F. dos Santos, L. Borges"
+  journal: "Brazilian Journal of Botany"
+  volume: "47"
+  pages: "1071-1090"
+  doi: "10.1007/s40415-024-01033-8"
 
 - year: 2024
   title: "Nonlinear optical properties in Pr<sup>3+</sup>-Er<sup>3+</sup>-codoped tellurite glasses"
