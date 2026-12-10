@@ -7,6 +7,17 @@
 #   link:      optional URL; link_label picks the button text (paper | thesis | more)
 #   text:      Markdown allowed
 
+- date: 2026-11-29
+  category: event
+  image: /assets/img/news/mrs-2026.jpg
+  title:
+    en: Matheus Lemes at the 2026 MRS Fall Meeting
+    pt: Matheus Lemes no 2026 MRS Fall Meeting
+  text:
+    en: From November 29 to December 4, PhD student Matheus Lemes was in Boston for the 2026 MRS Fall Meeting & Exhibit, one of the world's leading materials science conferences. He presented the poster *Plasmonic Modulation of Excitonic and Defect-Related Emission in Monolayer Transition-Metal Dichalcogenides on Gold Nanostructures* and took part in the symposium organized by Prof. Guilherme Migliato Marega (Rice University), a close partner of our group.
+    pt: De 29 de novembro a 4 de dezembro, o doutorando Matheus Lemes esteve em Boston para o 2026 MRS Fall Meeting & Exhibit, um dos principais congressos de ciência de materiais do mundo. Ele apresentou o pôster *Plasmonic Modulation of Excitonic and Defect-Related Emission in Monolayer Transition-Metal Dichalcogenides on Gold Nanostructures* e participou do simpósio organizado pelo Prof. Guilherme Migliato Marega (Rice University), grande parceiro do nosso grupo.
+  link: https://www.linkedin.com/posts/nanoplasmonics-ifsc-usp_nanoplasmonics-at-mrs-2026-our-phd-activity-7536455730602696704-Fcla
+
 - date: 2026-11-16
   category: event
   image: /assets/img/news/spsas-nqp-2026.jpg
