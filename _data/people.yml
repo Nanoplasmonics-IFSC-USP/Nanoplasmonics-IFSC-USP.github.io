@@ -242,7 +242,7 @@
 
 # ---------------- Undergraduates ----------------
 
-- name: Anderson
+- name: Anderson Eduardo de Carvalho Filho
   category: undergrad
   supervisor: Prof. Dr. Euclydes Marega Junior
   photo: /assets/img/people/anderson.jpg
@@ -254,8 +254,9 @@
       Computational Physics undergraduate at IFSC-USP. Works on the group's simulations and machine learning.
     pt: >-
       Graduando em Física Computacional no IFSC-USP. Atua nas simulações e em aprendizado de máquina no grupo.
+  lattes: http://lattes.cnpq.br/5056821975210843
 
-- name: Alexandre
+- name: Alexandre Bueno dos Santos Filho
   category: undergrad
   supervisor: Prof. Dr. Euclydes Marega Junior
   photo: /assets/img/people/alexandre.jpg
@@ -267,6 +268,8 @@
       Computational Physics undergraduate at IFSC-USP. Works on the group's simulations and machine learning.
     pt: >-
       Graduando em Física Computacional no IFSC-USP. Atua nas simulações e em aprendizado de máquina no grupo.
+  email: alexandrebuenofilho@usp.br
+  lattes: http://lattes.cnpq.br/4303622549106375
 
 # ---------------- Exchange students ----------------
 
