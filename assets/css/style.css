@@ -434,21 +434,17 @@ body:has(.profile[open]) { overflow: hidden; }
   .profile-photo { width: 140px; }
 }
 
-/* Members: one per line — photo on the left, details, bio and links on the right */
-#people-grid { grid-template-columns: 1fr; gap: 0; }
-.person-row { display: grid; grid-template-columns: 160px 1fr; column-gap: 32px; align-items: start; padding: 28px 0; border-bottom: 1px solid var(--line); }
-.person-row[hidden] { display: none; }
-.person-row:first-child { padding-top: 8px; }
-.person-row .person-photo { margin-bottom: 0; }
-.person-row .person-name { font-size: 1.25rem; }
-.person-row .person-role { margin-bottom: 4px; }
-.person-row .person-supervisor { margin: 0 0 2px; }
-.person-row .person-note { margin: 10px 0 0; }
-.person-row .person-bio { margin-top: 10px; }
-.person-row .person-bio p:last-child { margin-bottom: 0; }
-.person-row .person-links { margin-top: 12px; }
-@media (max-width: 560px) {
-  .person-row { grid-template-columns: 96px 1fr; column-gap: 18px; padding: 22px 0; }
+/* Member cards: align photo, tag, name, role, links and "Read more" across each grid row */
+@supports (grid-template-rows: subgrid) {
+  #people-grid .person { display: grid; grid-template-rows: subgrid; grid-row: span 6; row-gap: 0; align-content: start; }
+  #people-grid .person[hidden] { display: none; }
+  #people-grid .person-body { display: contents; }
+  #people-grid .person-photo { grid-row: 1; }
+  #people-grid .person-body > .person-tag   { grid-row: 2; }
+  #people-grid .person-body > .person-name  { grid-row: 3; }
+  #people-grid .person-body > .person-role  { grid-row: 4; }
+  #people-grid .person-body > .person-links { grid-row: 5; align-self: start; margin: 0 0 8px; }
+  #people-grid .person-body > .person-more-btn { grid-row: 6; }
 }
 .person-links { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 0; }
 

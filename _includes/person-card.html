@@ -8,6 +8,7 @@
   {% if p.linkedin and p.linkedin != "" %}<a class="chip" href="{{ p.linkedin }}">LinkedIn</a>{% endif %}
   {% if p.website and p.website != "" %}<a class="chip" href="{{ p.website }}">Website</a>{% endif %}
 </p>{% endcapture %}
+{% capture lattes_html %}<p class="person-links">{% if p.lattes and p.lattes != "" %}<a class="chip" href="{{ p.lattes }}">Lattes</a>{% endif %}</p>{% endcapture %}
 {% if p.category == "pi" %}
 <article class="person person-pi" data-category="pi">
   <div class="person-side">
@@ -28,8 +29,7 @@
   </div>
 </article>
 {% else %}
-{% assign tp = site.data.i18n[lang].people %}
-<article class="person person-row" data-category="{{ p.category }}">
+<article class="person" data-category="{{ p.category }}">
   <div class="person-photo">
     {% if p.photo and p.photo != "" %}
       <img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">
@@ -41,11 +41,32 @@
     {% if include.label %}<p class="person-tag">{{ include.label }}</p>{% endif %}
     <h3 class="person-name">{{ p.name }}</h3>
     {% if p.role %}<p class="person-role">{{ p.role[lang] | default: p.role.en }}</p>{% endif %}
-    {% if p.supervisor %}<p class="person-supervisor"><span>{% if p.category == "postdoc" %}{{ tp.supervisor_postdoc }}{% else %}{{ tp.supervisor }}{% endif %}:</span> {{ p.supervisor }}</p>{% endif %}
-    {% if p.cosupervisor %}<p class="person-supervisor"><span>{{ tp.cosupervisor }}:</span> {{ p.cosupervisor }}</p>{% endif %}
-    {% if p.note %}<p class="person-note">{{ p.note[lang] | default: p.note.en }}</p>{% endif %}
-    {% if p.bio %}<div class="person-bio">{{ p.bio[lang] | default: p.bio.en | markdownify }}</div>{% endif %}
-    {{ links_html }}
+    {{ lattes_html }}
+    {% if p.note or p.bio or p.supervisor %}
+    {% assign tp = site.data.i18n[lang].people %}
+    {% assign pid = p.name | slugify | prepend: "profile-" %}
+    <button type="button" class="person-more-btn" data-profile="{{ pid }}" aria-haspopup="dialog">{{ tp.read_more }}</button>
+    <dialog class="profile" id="{{ pid }}" aria-labelledby="{{ pid }}-name">
+      <div class="profile-inner">
+        <button type="button" class="profile-close" aria-label="{{ tp.close }}">&times;</button>
+        <div class="profile-head">
+          <div class="profile-photo">
+            {% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">{% else %}<img class="person-placeholder" src="{{ '/assets/img/logo.png' | relative_url }}" alt="" loading="lazy">{% endif %}
+          </div>
+          <div>
+            {% if include.label %}<p class="person-tag">{{ include.label }}</p>{% endif %}
+            <h3 class="profile-name" id="{{ pid }}-name">{{ p.name }}</h3>
+            {% if p.role %}<p class="person-role">{{ p.role[lang] | default: p.role.en }}</p>{% endif %}
+            {% if p.supervisor %}<p class="person-supervisor"><span>{% if p.category == "postdoc" %}{{ tp.supervisor_postdoc }}{% else %}{{ tp.supervisor }}{% endif %}:</span> {{ p.supervisor }}</p>{% endif %}
+            {% if p.cosupervisor %}<p class="person-supervisor"><span>{{ tp.cosupervisor }}:</span> {{ p.cosupervisor }}</p>{% endif %}
+            {{ links_html }}
+          </div>
+        </div>
+        {% if p.note %}<p class="person-note">{{ p.note[lang] | default: p.note.en }}</p>{% endif %}
+        {% if p.bio %}<div class="person-bio">{{ p.bio[lang] | default: p.bio.en | markdownify }}</div>{% endif %}
+      </div>
+    </dialog>
+    {% endif %}
   </div>
 </article>
 {% endif %}
