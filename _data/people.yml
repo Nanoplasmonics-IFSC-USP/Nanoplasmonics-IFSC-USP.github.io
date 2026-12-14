@@ -271,6 +271,21 @@
   email: alexandrebuenofilho@usp.br
   lattes: http://lattes.cnpq.br/4303622549106375
 
+- name: Rubens Antonio Alves Rosa
+  category: undergrad
+  supervisor: Prof. Dr. Euclydes Marega Junior
+  photo: /assets/img/people/rubens.jpg
+  role:
+    en: Undergraduate researcher · IFSC-USP
+    pt: Iniciação Científica · IFSC-USP
+  bio:
+    en: >-
+      Computational Physics undergraduate at IFSC-USP. Works on the group's simulations and machine learning.
+    pt: >-
+      Graduando em Física Computacional no IFSC-USP. Atua nas simulações e em aprendizado de máquina no grupo.
+  email: rubensa2003@usp.br
+  lattes: http://lattes.cnpq.br/3718297704277781
+
 # ---------------- Exchange students ----------------
 
 # ---------------- Technical staff ----------------
